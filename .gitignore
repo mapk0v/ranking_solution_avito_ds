@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.py[cod]
+train.csv.gz
+test.csv.gz
+sample_submission.csv
+submission.csv
+submission-top10.txt
